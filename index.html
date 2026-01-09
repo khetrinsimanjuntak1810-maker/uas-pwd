@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Data Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-left">
+        <img src="logo unindra.png" alt="Logo Kampus">
+    </div>
+    <div class="header-center">
+        <h1>UNIVERSITAS INDRAPRASTA PGRI</h1>
+        <p>Jl. Nangka No.58 Tanjung Barat - Jaksel</p>
+    </div>
+</header>
+
+<div class="main-area">
+
+    <aside class="sidebar">
+        <h3>TAMPIL DATA<br>KAMPUS A</h3>
+
+        <button class="btn merah" onclick="showForm()">Input Data Mahasiswa</button>
+        <button class="btn merah">Tampil Data Mahasiswa</button>
+        <button class="btn merah" onclick="showJadwal()">Jadwal Kuliah Mahasiswa</button>
+    </aside>
+
+    <section class="content">
+        <div id="form-mahasiswa">
+            <h2>Input Data Mahasiswa</h2>
+
+            <form>
+                <div class="row">
+                    <label>NPM</label><span>:</span>
+                    <input type="text">
+                </div>
+
+                <div class="row">
+                    <label>Nama</label><span>:</span>
+                    <input type="text">
+                </div>
+
+                <div class="row">
+                    <label>Alamat</label><span>:</span>
+                    <textarea rows="4"></textarea>
+                </div>
+
+                <button class="submit">Submit</button>
+            </form>
+        </div>
+
+        <div id="jadwal" style="display:none;">
+            <h2>Jadwal Kuliah</h2>
+
+            <table class="jadwal">
+                <tr>
+                    <th>Waktu</th>
+                    <th>Senin</th>
+                    <th>Selasa</th>
+                    <th>Rabu</th>
+                    <th>Kamis</th>
+                </tr>
+
+                <tr>
+                    <td>08:00 - 09:30</td>
+                    <td class="pink">Matematika Diskrit</td>
+                    <td class="hijau">Algoritma dan Pemrograman</td>
+                    <td class="biru">Sistem Operasi</td>
+                    <td class="kuning">Bahasa Inggris</td>
+                </tr>
+                <tr>
+                    <td>09:30 - 11:00</td>
+                    <td class="pink">Jaringan Komputer</td>
+                    <td class="hijau">Kalkulus</td>
+                    <td class="biru">Pemrograman Mobile</td>
+                    <td class="kuning">Pemrograman Web</td>
+                </tr>
+                <tr>
+                    <td>11:00 - 12:30</td>
+                    <td class="pink">Proyek Akhir</td>
+                    <td class="hijau">Arsitektur Komputer</td>
+                    <td class="biru">Keamanan Siber</td>
+                    <td class="kuning">Kecerdasan Buatan</td>
+                </tr>
+                <tr>
+                    <td colspan="5" class="abu">Istirahat</td>
+                </tr>
+            </table>
+        </div>
+
+    </section>
+
+</div>
+
+<footer>
+    Created By Khaterine Simanjuntak - 202433500311
+</footer>
+
+<script>
+function showForm(){
+    document.getElementById("form-mahasiswa").style.display = "block";
+    document.getElementById("jadwal").style.display = "none";
+}
+
+function showJadwal(){
+    document.getElementById("form-mahasiswa").style.display = "none";
+    document.getElementById("jadwal").style.display = "block";
+}
+</script>
+
+</body>
+</html>
